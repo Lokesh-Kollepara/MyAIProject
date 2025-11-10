@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+langchain-ollama
+langchain
+langchain-community
+faiss-cpu
+numpy
+pandas
+python-multipart
+streamlit
+requests
